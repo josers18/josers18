@@ -238,11 +238,11 @@ flowchart LR
 ### 📰 Latest from analyticsmadesimple.com
 
 <!-- BLOG-POST-LIST:START -->
+- [What are Hugging Face Spaces? Try and share AI demos without code](https://analyticsmadesimple.com/tutorials/hugging-face-spaces-try-share-ai-demos-without-code/) <sub>· Dec 07, 2026</sub>
 - [How to have people check AI-extracted document data before you trust it](https://analyticsmadesimple.com/tutorials/human-in-the-loop-document-verification-accuracy/) <sub>· Dec 04, 2026</sub>
 - [What is llama.cpp? A free program that runs AI models on your computer](https://analyticsmadesimple.com/tutorials/what-llamacpp-is-and-is-not-an-ai-company/) <sub>· Dec 02, 2026</sub>
 - [How to spend your first hour with Kimi, Moonshot AI’s assistant for long documents](https://analyticsmadesimple.com/tutorials/first-hour-with-kimi-docs-research-writing/) <sub>· Nov 30, 2026</sub>
 - [How to read a Hugging Face model page before you download a model](https://analyticsmadesimple.com/tutorials/reading-hugging-face-model-page-model-cards-licenses-specs/) <sub>· Nov 27, 2026</sub>
-- [Can Mirage, a free 22 MB AI model, read receipts as well as ChatGPT?](https://analyticsmadesimple.com/tutorials/mirage-free-tiny-vision-model-receipts-vs-chatgpt/) <sub>· Nov 26, 2026</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
