@@ -238,11 +238,11 @@ flowchart LR
 ### 📰 Latest from analyticsmadesimple.com
 
 <!-- BLOG-POST-LIST:START -->
+- [Should you use Kimi’s hosted service or download its open models?](https://analyticsmadesimple.com/tutorials/hosted-kimi-vs-moonshot-open-weights-plain-english/) <sub>· Dec 18, 2026</sub>
 - [How to check a Hugging Face dataset before you train on it](https://analyticsmadesimple.com/tutorials/hugging-face-datasets-previews-cards-provenance/) <sub>· Dec 16, 2026</sub>
 - [How to remove private data from documents before an AI tool reads them](https://analyticsmadesimple.com/tutorials/document-ai-privacy-security-pii-redaction/) <sub>· Dec 14, 2026</sub>
 - [Do you need a vector database for AI search, or is a vector library enough?](https://analyticsmadesimple.com/tutorials/vector-database-or-library-guide/) <sub>· Dec 11, 2026</sub>
 - [What to know before you upload files to Kimi, Moonshot AI’s assistant](https://analyticsmadesimple.com/tutorials/kimi-file-upload-habits-practical-limits/) <sub>· Dec 09, 2026</sub>
-- [What are Hugging Face Spaces? Try and share AI demos without code](https://analyticsmadesimple.com/tutorials/hugging-face-spaces-try-share-ai-demos-without-code/) <sub>· Dec 07, 2026</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
