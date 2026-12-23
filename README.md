@@ -238,11 +238,11 @@ flowchart LR
 ### 📰 Latest from analyticsmadesimple.com
 
 <!-- BLOG-POST-LIST:START -->
+- [When a phone scanner app is enough to turn paper forms into data](https://analyticsmadesimple.com/tutorials/scanner-apps-lighting-field-document-capture/) <sub>· Dec 23, 2026</sub>
 - [How to check every change Copilot makes in Excel, and undo only the wrong one](https://analyticsmadesimple.com/tutorials/excel-copilot-review-edits-undo-show-changes/) <sub>· Dec 22, 2026</sub>
 - [What is Gemini Helium, and how does Google’s new model change Sheets and Docs?](https://analyticsmadesimple.com/tutorials/gemini-helium-google-default-model-sheets-docs/) <sub>· Dec 21, 2026</sub>
 - [How to install LlamaIndex and build a script that answers questions about your files](https://analyticsmadesimple.com/tutorials/install-llamaindex-first-ask-my-folder-path/) <sub>· Dec 21, 2026</sub>
-- [What is OpenAI Skydive, and is it worth $100 a month to let ChatGPT run your computer?](https://analyticsmadesimple.com/tutorials/openai-skydive-chatgpt-computer-control-worth-it/) <sub>· Dec 20, 2026</sub>
-- [Should you use Kimi’s hosted service or download its open models?](https://analyticsmadesimple.com/tutorials/hosted-kimi-vs-moonshot-open-weights-plain-english/) <sub>· Dec 18, 2026</sub>
+- [What is OpenAI Skydive, and how do you use it to run your computer?](https://analyticsmadesimple.com/tutorials/openai-skydive-chatgpt-computer-control-worth-it/) <sub>· Dec 20, 2026</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
