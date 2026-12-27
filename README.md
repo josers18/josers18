@@ -238,11 +238,11 @@ flowchart LR
 ### 📰 Latest from analyticsmadesimple.com
 
 <!-- BLOG-POST-LIST:START -->
+- [What are Claude Opus 5.6 and Sonnet 5.6, and what do free users get?](https://analyticsmadesimple.com/tutorials/claude-opus-5-6-sonnet-5-6-free-users/) <sub>· Dec 26, 2026</sub>
 - [What is Claude Quick Write, and how do you use it to dictate into any app?](https://analyticsmadesimple.com/tutorials/claude-quick-write-dictate-any-app-privacy/) <sub>· Dec 25, 2026</sub>
 - [Where should you run an AI model from Hugging Face?](https://analyticsmadesimple.com/tutorials/hugging-face-inference-paths-serverless-dedicated-local/) <sub>· Dec 25, 2026</sub>
 - [What are Gemini minis, and how do you give one only the files it needs?](https://analyticsmadesimple.com/tutorials/gemini-minis-google-workspace-least-access/) <sub>· Dec 24, 2026</sub>
 - [What is GPT-6.3 Astra, and is it better at analyzing your data?](https://analyticsmadesimple.com/tutorials/gpt-6-3-astra-chatgpt-data-analysis-test/) <sub>· Dec 23, 2026</sub>
-- [When a phone scanner app is enough to turn paper forms into data](https://analyticsmadesimple.com/tutorials/scanner-apps-lighting-field-document-capture/) <sub>· Dec 23, 2026</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
