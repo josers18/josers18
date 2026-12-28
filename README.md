@@ -238,11 +238,11 @@ flowchart LR
 ### 📰 Latest from analyticsmadesimple.com
 
 <!-- BLOG-POST-LIST:START -->
+- [What is Amazon Ergo, and when should your company use a free open model from Amazon?](https://analyticsmadesimple.com/tutorials/amazon-ergo-open-model-bedrock-when-to-use/) <sub>· Dec 28, 2026</sub>
+- [When not to use Kimi: the jobs this AI assistant gets wrong](https://analyticsmadesimple.com/tutorials/when-kimi-is-the-wrong-tool/) <sub>· Dec 28, 2026</sub>
+- [How to run Meta’s free Muse Glimmer 1.5 model on your own computer](https://analyticsmadesimple.com/tutorials/meta-muse-glimmer-1-5-run-locally-private-files/) <sub>· Dec 27, 2026</sub>
 - [What are Claude Opus 5.6 and Sonnet 5.6, and what do free users get?](https://analyticsmadesimple.com/tutorials/claude-opus-5-6-sonnet-5-6-free-users/) <sub>· Dec 26, 2026</sub>
 - [What is Claude Quick Write, and how do you use it to dictate into any app?](https://analyticsmadesimple.com/tutorials/claude-quick-write-dictate-any-app-privacy/) <sub>· Dec 25, 2026</sub>
-- [Where should you run an AI model from Hugging Face?](https://analyticsmadesimple.com/tutorials/hugging-face-inference-paths-serverless-dedicated-local/) <sub>· Dec 25, 2026</sub>
-- [What are Gemini minis, and how do you give one only the files it needs?](https://analyticsmadesimple.com/tutorials/gemini-minis-google-workspace-least-access/) <sub>· Dec 24, 2026</sub>
-- [What is GPT-6.3 Astra, and is it better at analyzing your data?](https://analyticsmadesimple.com/tutorials/gpt-6-3-astra-chatgpt-data-analysis-test/) <sub>· Dec 23, 2026</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
