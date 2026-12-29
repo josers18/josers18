@@ -238,11 +238,11 @@ flowchart LR
 ### 📰 Latest from analyticsmadesimple.com
 
 <!-- BLOG-POST-LIST:START -->
+- [How do you build a weekly KPI page in ChatGPT Space that updates itself?](https://analyticsmadesimple.com/tutorials/chatgpt-space-weekly-kpi-page-check-numbers/) <sub>· Dec 29, 2026</sub>
 - [What is Amazon Ergo, and when should your company use a free open model from Amazon?](https://analyticsmadesimple.com/tutorials/amazon-ergo-open-model-bedrock-when-to-use/) <sub>· Dec 28, 2026</sub>
 - [When not to use Kimi: the jobs this AI assistant gets wrong](https://analyticsmadesimple.com/tutorials/when-kimi-is-the-wrong-tool/) <sub>· Dec 28, 2026</sub>
 - [How to run Meta’s free Muse Glimmer 1.5 model on your own computer](https://analyticsmadesimple.com/tutorials/meta-muse-glimmer-1-5-run-locally-private-files/) <sub>· Dec 27, 2026</sub>
 - [What are Claude Opus 5.6 and Sonnet 5.6, and what do free users get?](https://analyticsmadesimple.com/tutorials/claude-opus-5-6-sonnet-5-6-free-users/) <sub>· Dec 26, 2026</sub>
-- [What is Claude Quick Write, and how do you use it to dictate into any app?](https://analyticsmadesimple.com/tutorials/claude-quick-write-dictate-any-app-privacy/) <sub>· Dec 25, 2026</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
