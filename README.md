@@ -238,11 +238,11 @@ flowchart LR
 ### 📰 Latest from analyticsmadesimple.com
 
 <!-- BLOG-POST-LIST:START -->
+- [Where do you ask Power BI questions after the standalone Copilot ends on January 15?](https://analyticsmadesimple.com/tutorials/power-bi-standalone-copilot-retires-january-15/) <sub>· Jan 01, 2027</sub>
+- [Should you download a base, fine-tuned, or instruct AI model?](https://analyticsmadesimple.com/tutorials/open-model-landscape-foundations-fine-tunes-instruct/) <sub>· Jan 01, 2027</sub>
 - [Can a small business use Mistral 5 Nano and Flash instead of a paid AI model?](https://analyticsmadesimple.com/tutorials/mistral-5-nano-flash-small-business-open-model/) <sub>· Dec 31, 2026</sub>
 - [How to control your computer by voice with the free Freefall app](https://analyticsmadesimple.com/tutorials/freefall-control-computer-by-voice/) <sub>· Dec 30, 2026</sub>
 - [What is the easiest way to install llama.cpp on your computer?](https://analyticsmadesimple.com/tutorials/install-paths-for-normal-people-and-when-to-stop/) <sub>· Dec 30, 2026</sub>
-- [How do you build a weekly KPI page in ChatGPT Space that updates itself?](https://analyticsmadesimple.com/tutorials/chatgpt-space-weekly-kpi-page-check-numbers/) <sub>· Dec 29, 2026</sub>
-- [What is Amazon Ergo, and when should your company use a free open model from Amazon?](https://analyticsmadesimple.com/tutorials/amazon-ergo-open-model-bedrock-when-to-use/) <sub>· Dec 28, 2026</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
